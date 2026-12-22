@@ -1,0 +1,48 @@
+body {
+  font-family: sans-serif;
+  background: #0a0a12;
+  color: #fffde7;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+  background: #111124;
+  border: 2px solid #ffcc00;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+header h1 { color: #ffcc00; margin: 0; }
+header p { color: #fff9c4; opacity: 0.9; }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.grid figure { margin: 0; }
+
+.grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+  border: 2px solid #ffcc00;
+}
+
+.grid figcaption {
+  font-size: 12px;
+  text-align: center;
+  padding: 6px 0;
+  color: #ffec8b;
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
