@@ -1,0 +1,7 @@
+body { font-family: sans-serif; background: #1a0505; color: #ffffff; max-width: 900px; margin: 0 auto; padding: 20px; }
+header { text-align: center; margin-bottom: 20px; background: #ec0016; border-radius: 12px; padding: 16px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.grid figure { margin: 0; }
+.grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 8px; border: 2px solid #ec0016; }
+.grid figcaption { font-size: 12px; text-align: center; padding: 6px 0; opacity: 0.9; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr 1fr; } }
