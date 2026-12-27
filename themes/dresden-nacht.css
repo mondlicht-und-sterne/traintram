@@ -27,13 +27,15 @@ header p { color: #fff9c4; opacity: 0.9; }
 
 .grid figure { margin: 0; }
 
-.grid img {
+.grid img,
+.grid video {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   display: block;
   border-radius: 10px;
   border: 2px solid #ffcc00;
+  box-sizing: border-box;
 }
 
 .grid figcaption {
